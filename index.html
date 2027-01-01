@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -6,4 +6,25 @@
 <title>The AI Galaxy by Bebo | Engineering the Future</title>
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 80% 
+body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 80% 8%,#173f73,#070418 58%);color:#fff;overflow-x:hidden}
+#loader{position:fixed;inset:0;background:#05020f;display:flex;align-items:center;justify-content:center;font-size:23px;z-index:99;animation:hide 1s ease 2.4s forwards;text-align:center;padding:20px}
+@keyframes hide{to{opacity:0;visibility:hidden}}
+.stars,.circuit{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.stars{background-image:radial-gradient(#fff 1px,transparent 1.4px),radial-gradient(#7ee7ff 1.5px,transparent 1.8px),radial-gradient(#ffb7e6 1px,transparent 1.4px);background-size:58px 58px,112px 112px,172px 172px;animation:twinkle 2.8s infinite alternate}
+@keyframes twinkle{from{opacity:.45}to{opacity:1}}
+.circuit{opacity:.38}
+.shoot{position:fixed;top:11%;left:-10%;width:140px;height:3px;border-radius:3px;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-18deg);z-index:-1;animation:shoot 4.5s linear infinite}
+@keyframes shoot{0%,68%{left:-15%;opacity:0}74%{opacity:1}100%{left:110%;opacity:0}}
+nav{position:sticky;top:10px;margin:10px auto;width:fit-content;max-width:97%;background:rgba(8,25,55,.85);backdrop-filter:blur(12px);border:1px solid rgba(126,231,255,.55);border-radius:30px;padding:12px 15px;text-align:center;z-index:10}
+nav a{color:#c9f4ff;text-decoration:none;margin:0 6px;font-size:14px;font-weight:bold}
+header{text-align:center;padding:40px 18px 25px}
+.small{letter-spacing:3px;color:#7ee7ff;font-size:13px;font-weight:bold}
+h1{font-size:45px;margin:12px 0 6px;background:linear-gradient(90deg,#7ee7ff,#b388ff,#ff7ae0);-webkit-background-clip:text;color:transparent}
+.tag{color:#ffd6f2;font-size:20px;font-weight:bold;margin:6px}
+.typing{display:inline-block;overflow:hidden;white-space:nowrap;border-right:3px solid #7ee7ff;color:#aeeaff;font-size:18px;font-weight:bold;animation:type 3.5s steps(34) infinite alternate}
+@keyframes type{from{width:0}to{width:330px;max-width:92vw}}
+.sir{max-width:580px;margin:24px auto 14px;padding:20px 16px;border-radius:24px;background:linear-gradient(135deg,rgba(255,215,0,.24),rgba(255,79,216,.18));border:2px solid gold;box-shadow:0 0 38px rgba(255,215,0,.55);animation:pulse 2s infinite alternate}
+@keyframes pulse{from{box-shadow:0 0 22px rgba(255,215,0,.35)}to{box-shadow:0 0 48px rgba(255,215,0,.75)}}
+.sir small{letter-spacing:3px;color:#ffe98a;font-weight:bold}
+.sirName{font-size:36px;font-weight:900;letter-spacing:1px;margin:8px 0;color:#fff;text-shadow:0 0 18px gold,0 2px 0 #b8860b}
+.info{max-width:580px;margin:14px auto;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(126,231,255,.55);border-radius:24px;padding:22px;line-height:2.05;box-shadow:0 0 35px rgba(126,231,
