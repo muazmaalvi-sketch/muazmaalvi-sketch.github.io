@@ -3,95 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The AI Galaxy by Bebo | Engineering the Future</title>
+<title>Muazma Alvi | Artificial Intelligence Student</title>
 <style>
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 80% 8%,#173f73,#070418 58%);color:#fff;overflow-x:hidden}
-#loader{position:fixed;inset:0;background:#05020f;display:flex;align-items:center;justify-content:center;font-size:23px;z-index:99;animation:hide 1s ease 2s forwards;text-align:center;padding:20px}
-@keyframes hide{to{opacity:0;visibility:hidden}}
-.stars{position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.4px),radial-gradient(#7ee7ff 1.5px,transparent 1.8px);background-size:70px 70px,130px 130px;opacity:.8}
-nav{position:sticky;top:10px;margin:10px auto;width:fit-content;max-width:97%;background:#0a1e42;border:1px solid rgba(126,231,255,.55);border-radius:30px;padding:12px 15px;text-align:center;z-index:10}
-nav a{color:#c9f4ff;text-decoration:none;margin:0 6px;font-size:14px;font-weight:bold}
-header{text-align:center;padding:40px 18px 25px}
-.small{letter-spacing:3px;color:#7ee7ff;font-size:13px;font-weight:bold}
-h1{font-size:45px;margin:12px 0 6px;background:linear-gradient(90deg,#7ee7ff,#b388ff,#ff7ae0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tag{color:#ffd6f2;font-size:20px;font-weight:bold;margin:6px}
-.typing{color:#aeeaff;font-size:18px;font-weight:bold}
-.info{max-width:580px;margin:24px auto 14px;background:rgba(20,45,90,.75);border:1px solid rgba(126,231,255,.55);border-radius:24px;padding:22px;line-height:2.05;font-size:17px}
-.info b{color:#7ee7ff}
-.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px auto;max-width:620px}
-.stat{flex:1;min-width:105px;background:rgba(20,45,90,.75);border:1px solid rgba(255,183,230,.5);border-radius:20px;padding:16px 8px}
-.stat strong{display:block;font-size:30px;color:#7ee7ff}
-.sub{color:#d8ecff;max-width:680px;margin:18px auto;line-height:1.75}
-.planetWrap{height:315px;display:flex;align-items:center;justify-content:center;position:relative}
-.orbit{position:absolute;width:298px;height:298px;border:1px dashed rgba(126,231,255,.55);border-radius:50%;animation:spin 16s linear infinite}
-.orbit i{position:absolute;top:-10px;left:50%;width:20px;height:20px;border-radius:50%;background:#7ee7ff;box-shadow:0 0 20px #7ee7ff}
-.orbit2{width:240px;height:240px;animation-duration:11s;animation-direction:reverse}
-.orbit2 i{background:#ff7ae0;box-shadow:0 0 20px #ff7ae0}
-@keyframes spin{to{transform:rotate(360deg)}}
-.gear{position:absolute;right:9%;top:14px;font-size:58px;animation:spin 8s linear infinite}
-.gear2{left:8%;right:auto;top:auto;bottom:18px;font-size:42px;animation-direction:reverse}
-.planet{width:190px;height:190px;border-radius:50%;position:relative;background:radial-gradient(circle at 30% 25%,#e3fbff 0,#7ee7ff 20%,#7b2fff 54%,#ff4fd8 82%,#16073d 100%);box-shadow:inset -30px -20px 48px rgba(0,0,0,.58),0 0 70px #4fc3ff;animation:float 4s ease-in-out infinite}
-.planet:before{content:"</>";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:900;color:#fff}
-.planet:after{content:"";position:absolute;left:-75px;right:-75px;top:82px;height:52px;border:5px solid #7ee7ff;border-top-color:transparent;border-left-color:#ff7ae0;border-right-color:#ff7ae0;border-radius:50%;transform:rotate(-15deg)}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.btn{display:inline-block;margin:8px;padding:14px 25px;border-radius:30px;background:linear-gradient(90deg,#00b7ff,#7b2fff,#ff4fd8);color:#fff;text-decoration:none;font-weight:bold}
-section{max-width:980px;margin:auto;padding:38px 20px}
-h2{text-align:center;color:#aeeaff;font-size:31px}
-.card{background:rgba(18,38,78,.82);border:1px solid rgba(126,231,255,.38);border-radius:24px;padding:25px;line-height:1.7;color:#eef7ff}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card h3{color:#7ee7ff;margin-top:0}
-.icon{font-size:36px}
-.badge{display:inline-block;background:linear-gradient(90deg,#00b7ff,#ff4fd8);padding:5px 13px;border-radius:18px;font-size:13px;font-weight:bold}
-.skill{display:inline-block;margin:6px;padding:11px 18px;border-radius:22px;background:rgba(20,45,90,.8);border:1px solid #7ee7ff;font-weight:bold}
-.center{text-align:center}
-input,textarea{width:100%;padding:14px;margin:8px 0 16px;border-radius:14px;border:1px solid #7ee7ff;background:rgba(255,255,255,.08);color:#fff}
-button{padding:14px 30px;border:0;border-radius:30px;background:linear-gradient(90deg,#00b7ff,#ff4fd8);color:#fff;font-weight:bold}
-footer{text-align:center;padding:38px 20px;color:#cfeaff;line-height:1.9}
-footer a{color:#7ee7ff}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#04070d;color:#eef1f6;line-height:1.7}
+h1,h2,h3,.logo{font-family:Georgia,serif}
+a{color:#e8c877;text-decoration:none}
+section{max-width:1100px;margin:auto;padding:80px 22px}
+.kicker{text-align:center;letter-spacing:4px;color:#c9a24b;font-size:12px}
+h2{font-size:36px;text-align:center}h2 span{color:#e8c877}
+.line{width:72px;height:2px;background:#c9a24b;margin:16px auto 42px}
+p{color:#b8c0cf}
+nav{position:sticky;top:0;z-index:9;background:#04070d;border-bottom:1px solid #c9a24b;padding:15px 22px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px}.logo span{color:#e8c877}
+.links{display:flex;gap:22px;font-size:14px}.links a{color:#fff}
+.burger{display:none;background:none;border:1px solid #c9a24b;color:#e8c877;font-size:20px;padding:3px 12px;border-radius:8px}
+@media(max-width:850px){.burger{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;background:#04070d;flex-direction:column;padding:20px}.links.open{display:flex}h1{font-size:42px!important}}
+header{text-align:center;padding:85px 22px;background:radial-gradient(circle at 50% 0,#1a3a6e,#071426 55%,#04070d)}
+.monogram{width:102px;height:102px;margin:0 auto 24px;border:2px solid #c9a24b;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:37px;color:#e8c877;background:#0b1e3a;box-shadow:0 0 40px rgba(201,162,75,.4)}
+.eyebrow{letter-spacing:5px;color:#e8c877;font-size:12px}
+h1{font-size:60px;font-weight:normal;margin:12px 0 5px}
+.title{color:#e8c877;font-family:Georgia,serif;font-style:italic;font-size:19px}
+header p{max-width:720px;margin:22px auto}
+.btn{display:inline-block;margin:8px;padding:14px 30px;border-radius:30px;background:linear-gradient(90deg,#a8842f,#e8c877);color:#111;font-weight:bold}
+.btn.out{background:transparent;color:#e8c877;border:1px solid #c9a24b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,#0d2247,#081830);border:1px solid rgba(201,162,75,.45);border-radius:18px;padding:28px}
+.card:hover{border-color:#e8c877}
+.card h3{color:#e8c877;margin:7px 0}
+.card small{color:#c9a24b;letter-spacing:2px;font-size:11px}
+.icon{font-size:31px}
+.about{max-width:820px;margin:auto;text-align:center;font-size:17px}
+.tag{display:inline-block;margin-top:14px;padding:5px 13px;border-radius:15px;background:rgba(201,162,75,.16);color:#e8c877;font-size:13px}
+.timeline{max-width:760px;margin:auto;border-left:2px solid #c9a24b;padding-left:28px}
+.timeline .card{margin-bottom:20px}
+.skills{max-width:820px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px 40px}
+.skill label{display:flex;justify-content:space-between;margin-bottom:6px}
+.skill label span{color:#c9a24b;font-size:13px}
+.bar{height:7px;background:#12294f;border-radius:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#a8842f,#e8c877);border-radius:6px}
+input,textarea{width:100%;padding:14px;margin:8px 0 15px;border-radius:12px;border:1px solid #c9a24b;background:#071426;color:#fff}
+button{padding:14px 34px;border:0;border-radius:30px;background:linear-gradient(90deg,#a8842f,#e8c877);font-weight:bold}
+footer{text-align:center;padding:42px 20px;border-top:1px solid #c9a24b}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.show{opacity:1;transform:none}
 </style>
 </head>
 <body>
-<div id="loader">⚙️ Engineering the AI Galaxy... 🪐</div>
-<div class="stars"></div>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<nav>
+<div class="logo">Muazma <span>Alvi</span></div>
+<button class="burger" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+<div class="links" id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#profiles">Profiles</a><a href="#goals">Goals</a><a href="#contact">Contact</a></div>
+</nav>
+
 <header id="home">
-<p class="small">⚙️ WELCOME TO MY AI GALAXY ⚙️</p>
-<h1>The AI Galaxy by Bebo</h1>
-<p class="tag">Engineering the Future 🚀</p>
-<div class="typing">Future AI Engineer | Muazma Alvi</div>
-<div class="info">👩‍🎓 <b>Name:</b> <strong>Muazma Alvi</strong><br>🤖 <b>Department:</b> <strong>Artificial Intelligence</strong><br>🎓 <b>Program:</b> BS Artificial Intelligence<br>📚 <b>Semester:</b> <strong>1st Semester</strong><br>🏫 <b>University:</b> The Islamia University of Bahawalpur (IUB)</div>
-<div class="stats"><div class="stat"><strong>3</strong>Projects</div><div class="stat"><strong>8</strong>Skills</div><div class="stat"><strong>1st</strong>Semester</div><div class="stat"><strong>AI</strong>Department</div></div>
-<p class="sub">Hi, I am Muazma Alvi, a future AI Engineer studying at IUB. I am learning Python, JavaScript, HTML, CSS, C++, GitHub and AI tools, and engineering my own galaxy one project at a time.</p>
-<div class="planetWrap"><div class="gear">⚙️</div><div class="gear gear2">⚙️</div><div class="orbit"><i></i></div><div class="orbit orbit2"><i></i></div><div class="planet"></div></div>
-<a class="btn" href="#projects">Explore My Galaxy</a><a class="btn" href="#contact">Contact Me</a>
+<div class="monogram">MA</div>
+<p class="eyebrow">PROFESSIONAL PORTFOLIO</p>
+<h1>Muazma Alvi</h1>
+<p class="title">Artificial Intelligence Student | Aspiring Technology Professional</p>
+<p>An Artificial Intelligence student from Pakistan, building a strong foundation in programming, intelligent systems and modern digital technology, with a commitment to continuous learning and professional growth.</p>
+<a class="btn" href="#projects">Explore Portfolio</a><a class="btn out" href="#contact">Contact Me</a>
 </header>
-<section id="about"><h2>🌠 Beyond the Stars</h2><div class="card">Hello! I am <b>Muazma Alvi</b>, a student of <b>BS Artificial Intelligence, 1st Semester</b>, in the <b>Department of Artificial Intelligence</b> at The Islamia University of Bahawalpur. My dream is to become an <b>AI Engineer</b> who builds smart technology that helps people. I am learning <b>Python, JavaScript, HTML, CSS and C++</b>, along with artificial intelligence, web development and engineering.</div></section>
-<section id="skills"><h2>⚙️ My Skills & Expertise</h2><div class="cards">
-<div class="card"><div class="icon">🤖</div><h3>Artificial Intelligence</h3><p>AI concepts, smart systems, machine learning basics and modern AI tools.</p></div>
-<div class="card"><div class="icon">🐍</div><h3>Python</h3><p>Python programming for AI, logic building and problem solving.</p></div>
-<div class="card"><div class="icon">🟨</div><h3>JavaScript</h3><p>JavaScript for making websites interactive and alive.</p></div>
-<div class="card"><div class="icon">🌐</div><h3>HTML</h3><p>HTML for building the structure of beautiful websites.</p></div>
-<div class="card"><div class="icon">🎨</div><h3>CSS</h3><p>CSS for colors, design, animation and responsive layouts.</p></div>
-<div class="card"><div class="icon">💠</div><h3>C++</h3><p>C++ programming for strong logic, speed and engineering thinking.</p></div>
-<div class="card"><div class="icon">🐙</div><h3>GitHub</h3><p>Hosting projects and publishing websites with GitHub Pages.</p></div>
-<div class="card"><div class="icon">⚙️</div><h3>Engineering Mindset</h3><p>Problem solving and designing solutions step by step.</p></div>
-</div><div class="center" style="margin-top:20px"><span class="skill">🤖 AI</span><span class="skill">🐍 Python</span><span class="skill">🟨 JavaScript</span><span class="skill">🌐 HTML</span><span class="skill">🎨 CSS</span><span class="skill">💠 C++</span><span class="skill">🐙 GitHub</span><span class="skill">⚙️ Engineering</span></div></section>
-<section id="projects"><h2>🌌 My Engineering Projects</h2><div class="cards">
-<div class="card"><div class="icon">🚀</div><h3>Portfolio Website</h3><p>My personal AI Galaxy portfolio created with HTML, CSS and JavaScript, hosted on GitHub Pages.</p><p><span class="badge">HTML | CSS | JavaScript</span></p></div>
-<div class="card"><div class="icon">🧮</div><h3>Calculator</h3><p>A calculator project built with programming logic, like Python and C++ thinking.</p><p><span class="badge">Python | C++ | Logic</span></p></div>
-<div class="card"><div class="icon">🤖</div><h3>AI Chatbot</h3><p>An AI chatbot project exploring how artificial intelligence interacts with users.</p><p><span class="badge">AI | Python | Chatbot</span></p></div>
+
+<section id="about" class="reveal"><p class="kicker">WHO I AM</p><h2>About <span>Me</span></h2><div class="line"></div>
+<p class="about">I am Muazma Alvi, a student of Artificial Intelligence with a deep interest in programming, technology and how intelligent systems are shaping the future. Alongside my technical studies, I value personal development, discipline and continuous learning. My goal is to grow into a capable technology professional who combines technical knowledge with integrity, communication and a desire to contribute meaningfully to society.</p></section>
+
+<section id="education" class="reveal"><p class="kicker">ACADEMIC BACKGROUND</p><h2>My <span>Education</span></h2><div class="line"></div>
+<div class="timeline">
+<div class="card"><small>CURRENTLY PURSUING</small><h3>BS Artificial Intelligence</h3><p>The Islamia University of Bahawalpur.</p></div>
+<div class="card"><small>INTERMEDIATE</small><h3>The Canadian Institute, Rahim Yar Khan</h3><p>Completed intermediate education.</p></div>
+<div class="card"><small>MATRICULATION</small><h3>The Prime Knowledge School</h3><p>Completed matriculation.</p></div>
 </div></section>
-<section><h2>🛰️ My Journey to Become an AI Engineer</h2><div class="cards">
-<div class="card"><h3>🎓 Academic Journey</h3><p>Studying BS Artificial Intelligence, 1st Semester, Department of Artificial Intelligence, IUB.</p></div>
-<div class="card"><h3>💻 Coding Journey</h3><p>Learning Python, JavaScript, HTML, CSS, C++ and AI tools every day.</p></div>
-<div class="card"><h3>🚀 Future Goal</h3><p>To become an AI Engineer and build technology that helps people.</p></div>
+
+<section id="skills" class="reveal"><p class="kicker">WHAT I AM DEVELOPING</p><h2>My <span>Skills</span></h2><div class="line"></div>
+<div class="skills">
+<div class="skill"><label>HTML <span>Developing</span></label><div class="bar"><i style="width:65%"></i></div></div>
+<div class="skill"><label>CSS <span>Developing</span></label><div class="bar"><i style="width:60%"></i></div></div>
+<div class="skill"><label>JavaScript <span>Learning</span></label><div class="bar"><i style="width:40%"></i></div></div>
+<div class="skill"><label>Python <span>Learning</span></label><div class="bar"><i style="width:45%"></i></div></div>
+<div class="skill"><label>Artificial Intelligence <span>Studying</span></label><div class="bar"><i style="width:50%"></i></div></div>
+<div class="skill"><label>Programming Fundamentals <span>Developing</span></label><div class="bar"><i style="width:55%"></i></div></div>
+<div class="skill"><label>Research & Problem Solving <span>Developing</span></label><div class="bar"><i style="width:60%"></i></div></div>
+<div class="skill"><label>Digital Tools <span>Developing</span></label><div class="bar"><i style="width:65%"></i></div></div>
 </div></section>
-<section id="contact"><h2>💌 Let's Connect Across the Galaxy</h2><div class="card">
-<label>Your Name</label><input placeholder="Enter your name">
-<label>Email Address</label><input placeholder="Enter your email">
-<label>Message</label><textarea rows="4" placeholder="Write your message"></textarea>
-<button>Send Message</button></div></section>
-<footer>⚙️ Designed and Engineered by <b>Muazma Alvi (Bebo)</b> 💜<br>BS Artificial Intelligence, 1st Semester, IUB<br><a href="#home">Home</a> · <a href="#about">About</a> · <a href="#skills">Skills</a> · <a href="#projects">Projects</a></footer>
-</body>
-</html>
+
+<section id="projects" class="reveal"><p class="kicker">SELECTED WORK</p><h2>My <span>Projects</span></h2><div class="line"></div>
+<div class="grid">
+<div class="card"><div class="icon">💼</div><h3>Personal
