@@ -1,121 +1,58 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muazma Alvi | AI Portfolio</title>
-
+<title>The AI Galaxy by Bebo</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f6fb;
-  color: #20243a;
-  text-align: center;
-}
-
-header {
-  background: #172554;
-  color: white;
-  padding: 65px 20px;
-}
-
-header h1 {
-  font-size: 38px;
-}
-
-header p {
-  color: #dbeafe;
-}
-
-section {
-  background: white;
-  margin: 25px auto;
-  padding: 25px;
-  width: 88%;
-  max-width: 650px;
-  border-radius: 15px;
-  box-shadow: 0 3px 12px #00000010;
-}
-
-h2 {
-  color: #294a91;
-}
-
-p {
-  line-height: 1.7;
-}
-
-footer {
-  background: #172554;
-  color: white;
-  padding: 20px;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0618;color:#fff;overflow-x:hidden}
+.stars{position:fixed;inset:0;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ffb7e6 1px,transparent 1px);background-size:70px 70px,110px 110px;opacity:.7;z-index:-2}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;background:#ff4fd8;filter:blur(130px);opacity:.35;top:-120px;right:-100px;z-index:-1}
+.glow2{position:fixed;width:380px;height:380px;border-radius:50%;background:#7b2fff;filter:blur(130px);opacity:.4;bottom:-100px;left:-100px;z-index:-1}
+header{text-align:center;padding:70px 20px 40px}
+.planet{font-size:70px}
+h1{font-size:42px;margin:10px 0;background:linear-gradient(90deg,#ff7ae0,#b388ff,#7ee7ff);-webkit-background-clip:text;color:transparent}
+.tag{color:#ffd6f2;font-size:18px}
+.sub{color:#cfc7ff;max-width:650px;margin:18px auto;line-height:1.7}
+.btn{display:inline-block;margin:8px;padding:12px 22px;border-radius:30px;background:linear-gradient(90deg,#ff4fd8,#7b2fff);color:#fff;text-decoration:none;font-weight:bold}
+section{max-width:950px;margin:auto;padding:35px 20px}
+h2{text-align:center;color:#ffb7e6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,183,230,.35);border-radius:20px;padding:24px;box-shadow:0 0 25px rgba(255,79,216,.18)}
+.card h3{color:#7ee7ff}
+.card p{color:#e6e0ff;line-height:1.6}
+.skill{display:inline-block;margin:6px;padding:9px 16px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid #b388ff}
+.center{text-align:center}
+footer{text-align:center;padding:35px;color:#cfc7ff}
 </style>
 </head>
-
 <body>
-
+<div class="stars"></div><div class="glow"></div><div class="glow2"></div>
 <header>
-  <h1>Muazma Alvi</h1>
-  <h3>BS Artificial Intelligence Student</h3>
-  <p>Learning Today, Building Tomorrow.</p>
+<div class="planet">🪐</div>
+<h1>The AI Galaxy by Bebo</h1>
+<p class="tag">Engineering the Future ✨</p>
+<p class="sub">Hi, I am Muazma Alvi, an Artificial Intelligence student at IUB. I am learning HTML, CSS, GitHub and AI tools, and building my own galaxy one project at a time.</p>
+<a class="btn" href="#projects">Explore My Galaxy</a>
+<a class="btn" href="#skills">My Skills</a>
 </header>
-
-<section>
-  <h2>About Me</h2>
-  <p>
-    Hello! I am Muazma Alvi, a BS Artificial
-    Intelligence student passionate about
-    technology, programming and innovation.
-    I enjoy learning new skills and exploring AI.
-  </p>
+<section id="projects">
+<h2>🌌 My Projects</h2>
+<div class="cards">
+<div class="card"><h3>🚀 Portfolio Website</h3><p>My personal portfolio website created with HTML and CSS and hosted on GitHub Pages.</p></div>
+<div class="card"><h3>🧮 Calculator</h3><p>A simple calculator project built to practice web development basics.</p></div>
+<div class="card"><h3>🤖 AI Chatbot</h3><p>A simple AI chatbot project exploring how artificial intelligence can interact with users.</p></div>
+</div>
 </section>
-
-<section>
-  <h2>My Education</h2>
-  <p>BS Artificial Intelligence</p>
-  <p>Currently Undergraduate Student</p>
+<section id="skills" class="center">
+<h2>⭐ My Skills</h2>
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Artificial Intelligence</span><span class="skill">GitHub</span><span class="skill">AI Tools</span>
 </section>
-
-<section>
-  <h2>My Skills</h2>
-  <p>Python | HTML | CSS | Communication |
-  Creative Thinking | Problem Solving</p>
+<section class="center">
+<h2>🎓 Education</h2>
+<p>BS Artificial Intelligence, 1st Semester<br>Islamia University of Bahawalpur (IUB)</p>
 </section>
-
-<section>
-  <h2>My Projects</h2>
-  <p>
-    AI Portfolio Website
-    <br>
-    More projects coming soon!
-  </p>
-</section>
-
-<section>
-  <h2>My Services</h2>
-  <p>
-    Content Writing<br>
-    AI-assisted Content Creation<br>
-    Creative Ideas
-  </p>
-</section>
-
-<section>
-  <h2>Contact Me</h2>
-  <p>Thank you for visiting my portfolio!</p>
-</section>
-
-<footer>
-  <p>© 2026 Muazma Alvi</p>
-  <p>Personal AI Portfolio</p>
-</footer>
-
+<footer>Made with 💜 in The AI Galaxy by Bebo</footer>
 </body>
 </html>
