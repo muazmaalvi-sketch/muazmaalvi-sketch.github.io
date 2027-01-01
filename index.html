@@ -3,198 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muazma Alvi | BS Artificial Intelligence Student & Aspiring AI Professional</title>
-<meta name="description" content="Official portfolio of Muazma Alvi, BS Artificial Intelligence student at The Islamia University of Bahawalpur, interested in AI, Python, web development and public administration.">
-<link rel="icon" href="data:image/svg+xml,[STRIPPED]">
+<title>Muazma Alvi | Portfolio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;scroll-behavior:smooth}
-body{background:#080B12;color:#F5F5F5;line-height:1.7}
-a{text-decoration:none}
-nav{position:sticky;top:0;z-index:100;background:rgba(8,11,18,.96);border-bottom:1px solid #D6B56D;padding:16px 6%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:24px;font-weight:bold;color:#D6B56D}
-.links a{color:#F5F5F5;margin-left:18px}
-.links a:hover,.links a.active{color:#D6B56D}
-.burger{display:none;background:none;border:0;color:#D6B56D;font-size:28px;cursor:pointer}
-header{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:radial-gradient(circle at top,#1d2b45,#080B12 65%)}
-.ma{width:110px;height:110px;margin:0 auto 25px;border:2px solid #D6B56D;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;color:#D6B56D;background:#101827;box-shadow:0 0 35px rgba(214,181,109,.35)}
-h1{font-size:52px}h1 span,h2{color:#D6B56D}
-.title{font-size:21px;color:#AAB2C0;margin:12px 0}
-.intro{max-width:760px;margin:18px auto 30px;color:#AAB2C0}
-.btn{display:inline-block;background:#D6B56D;color:#080B12;padding:13px 26px;border-radius:30px;margin:6px;font-weight:bold;transition:.3s;border:0;cursor:pointer}
-.btn:hover{transform:translateY(-3px)}
-.btn.outline{background:transparent;color:#D6B56D;border:1px solid #D6B56D}
-section{max-width:1100px;margin:auto;padding:75px 20px;scroll-margin-top:80px}
-h2{font-size:36px;text-align:center;margin-bottom:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#151F30;border:1px solid rgba(214,181,109,.35);border-radius:18px;padding:25px;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#D6B56D}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#080B12;color:#fff;line-height:1.7}
+nav{position:sticky;top:0;background:#080B12;border-bottom:1px solid #D6B56D;padding:15px;text-align:center}
+nav a{color:#fff;margin:0 7px;text-decoration:none;font-size:14px}
+header{text-align:center;padding:70px 20px;background:radial-gradient(circle at top,#1d2b45,#080B12 65%)}
+.ma{width:110px;height:110px;margin:auto;border:2px solid #D6B56D;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;color:#D6B56D}
+h1{font-size:40px;margin-top:20px}h1 span,h2{color:#D6B56D}
+h2{text-align:center;font-size:32px;margin-bottom:25px}
+section{max-width:1000px;margin:auto;padding:60px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#151F30;border:1px solid rgba(214,181,109,.35);border-radius:16px;padding:22px}
 .card p,.card li{color:#AAB2C0}
-.icon{font-size:34px;margin-bottom:12px}
-.tag{display:inline-block;background:#101827;color:#D6B56D;border:1px solid #D6B56D;padding:5px 12px;border-radius:20px;margin:4px;font-size:13px}
-.timeline{border-left:2px solid #D6B56D;padding-left:25px}
-.timeline .card{margin-bottom:20px;position:relative}
-.timeline .card:before{content:"";width:14px;height:14px;background:#D6B56D;border-radius:50%;position:absolute;left:-33px;top:28px}
+.btn{display:inline-block;background:#D6B56D;color:#000;padding:12px 22px;border-radius:30px;margin:6px;font-weight:bold;text-decoration:none;border:0;cursor:pointer}
+.outline{background:transparent;color:#D6B56D;border:1px solid #D6B56D}
+.tag{display:inline-block;border:1px solid #D6B56D;color:#D6B56D;padding:4px 11px;border-radius:20px;margin:4px;font-size:13px}
+input,textarea{width:100%;padding:13px;margin:8px 0;background:#101827;border:1px solid #33415c;border-radius:10px;color:#fff}
+footer{text-align:center;padding:35px;color:#AAB2C0;border-top:1px solid #D6B56D}
+footer a{color:#D6B56D;margin:0 8px;text-decoration:none}
 ul{padding-left:20px}
-input,textarea{width:100%;padding:14px;margin:8px 0;background:#101827;border:1px solid #33415c;border-radius:12px;color:#fff}
-footer{background:#05070c;text-align:center;padding:40px 20px;color:#AAB2C0;border-top:1px solid #D6B56D}
-footer a{color:#D6B56D;margin:0 10px}
-#topBtn{position:fixed;right:20px;bottom:20px;background:#D6B56D;border:0;width:48px;height:48px;border-radius:50%;font-size:20px;cursor:pointer;display:none}
-.reveal{opacity:0;transform:translateY(25px);transition:.7s}
-.reveal.show{opacity:1;transform:none}
-@media(max-width:850px){
-.burger{display:block}
-.links{display:none;position:absolute;top:68px;left:0;width:100%;background:#101827;padding:20px;text-align:center}
-.links.open{display:block}
-.links a{display:block;margin:14px 0}
-h1{font-size:36px}
-}
-@media(prefers-reduced-motion:reduce){
-*{scroll-behavior:auto!important;transition:none!important}
-.reveal{opacity:1;transform:none}
-}
 </style>
 </head>
 <body>
-
-<nav>
-<div class="logo">Muazma Alvi</div>
-<button class="burger" id="burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="menu" onclick="toggleMenu()">☰</button>
-<div class="links" id="menu">
-<a href="#home" class="active">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
-</div>
-</nav>
-
-<header id="home"><div>
-<div class="ma">MA</div>
-<h1>Hello, I'm <span>Muazma Alvi</span></h1>
-<p class="title">BS Artificial Intelligence Student | Aspiring AI Professional</p>
-<p class="intro">I am an ambitious and curious learner with a growing interest in Artificial Intelligence, programming and modern technology. I enjoy exploring new ideas, developing practical projects and continuously improving my technical knowledge.</p>
-<a class="btn" href="#projects">Explore My Work</a>
-<a class="btn outline" href="#contact">Contact Me</a>
-</div></header>
-
-<main>
-<section id="about" class="reveal"><h2>About Me</h2><div class="card">
-<p>My name is Muazma Alvi, and I am currently pursuing a Bachelor of Science in Artificial Intelligence at The Islamia University of Bahawalpur.</p><br>
-<p>My academic journey has helped me develop an interest in technology, programming and problem-solving. I am particularly interested in understanding how Artificial Intelligence works and how modern technologies can solve real-world problems.</p><br>
-<p>I believe in continuous learning, practical experience and personal development. I enjoy exploring AI tools, learning programming concepts and building small projects that help me improve my skills.</p><br>
-<p>Alongside my technological interests, I also have a long-term interest in public administration and competitive examinations. My goal is to build a strong educational and professional foundation while continuously expanding my knowledge.</p>
-</div></section>
-
-<section id="education" class="reveal"><h2>My Education</h2>
-<div class="timeline">
-<div class="card"><h3>Bachelor of Science in Artificial Intelligence (BS AI)</h3><p>The Islamia University of Bahawalpur (IUB)</p><p>Status: Currently Studying</p><p>Location: Pakistan</p><p>Field: Artificial Intelligence and Computing</p></div>
-<div class="card"><h3>F.Sc Pre-Medical</h3><p>The Canadian Institute</p><p>Location: Rahim Yar Khan, Pakistan</p><p>Subjects: Biology, Chemistry and Physics</p></div>
-<div class="card"><h3>Matriculation</h3><p>The Prime Knowledge School</p></div>
-</div><br>
-
-<h2>Learning Resources</h2>
-<div class="grid">
-<div class="card"><div class="icon">🎓</div><h3>Academic Learning</h3><p>University lectures, practical assignments and projects.</p></div>
-<div class="card"><div class="icon">📖</div><h3>Books & Study Material</h3><p>Learning through books and academic study resources.</p></div>
-<div class="card"><div class="icon">💻</div><h3>Programming Tutorials</h3><p>Learning programming concepts through tutorials and practice.</p></div>
-<div class="card"><div class="icon">🤖</div><h3>AI Tools</h3><p>Exploring AI tools for learning, productivity and creativity.</p></div>
-</div>
-</section>
-
-<section id="skills" class="reveal"><h2>Technical Skills</h2>
-<div class="grid">
-<div class="card"><div class="icon">🌐</div><h3>HTML</h3><p>Basic Web Structure</p></div>
-<div class="card"><div class="icon">🎨</div><h3>CSS</h3><p>Styling and Responsive Design</p></div>
-<div class="card"><div class="icon">🐍</div><h3>Python</h3><p>Beginner Level</p></div>
-<div class="card"><div class="icon">🐙</div><h3>GitHub</h3><p>Basic Repository and Project Management</p></div>
-<div class="card"><div class="icon">🤖</div><h3>Artificial Intelligence</h3><p>Learning and Exploration</p></div>
-<div class="card"><div class="icon">✨</div><h3>AI Tools</h3><p>Exploring AI-powered tools and productivity solutions</p></div>
-<div class="card"><div class="icon">⚡</div><h3>JavaScript</h3><p>Currently Learning</p></div>
-</div><br>
-<h2>Professional Strengths</h2>
-<div class="card" style="text-align:center">
-<span class="tag">Continuous Learning</span><span class="tag">Creativity</span><span class="tag">Problem-Solving</span><span class="tag">Adaptability</span><span class="tag">Time Management</span><span class="tag">Independent Learning</span>
-</div></section>
-
-<section id="interests" class="reveal"><h2>Areas of Interest</h2>
-<div class="grid">
-<div class="card"><div class="icon">🤖</div><h3>Artificial Intelligence</h3><p>Exploring intelligent systems, AI applications and emerging technologies.</p></div>
-<div class="card"><div class="icon">🐍</div><h3>Python Programming</h3><p>Learning programming fundamentals and developing logical thinking.</p></div>
-<div class="card"><div class="icon">💻</div><h3>Web Development</h3><p>Creating responsive and user-friendly websites.</p></div>
-<div class="card"><div class="icon">🚀</div><h3>Technology and Innovation</h3><p>Exploring modern digital tools and technological developments.</p></div>
-<div class="card"><div class="icon">🏛️</div><h3>Public Administration</h3><p>Learning about governance, administration and public service.</p></div>
-<div class="card"><div class="icon">📚</div><h3>Competitive Examination</h3><p>Long-term interest in preparing for Pakistan's CSS examination.</p></div>
-</div></section>
-
-<section id="projects" class="reveal"><h2>My Projects</h2>
-<div class="grid">
-<div class="card"><h3>Personal Portfolio Website</h3><p>A personal portfolio website designed to present my academic background, technical skills, interests and projects in a professional digital format.</p><br><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br><br><a class="btn" href="https://github.com/muazmaalvi-sketch" target="_blank" rel="noopener noreferrer">View GitHub</a></div>
-<div class="card"><h3>Calculator Application</h3><p>A basic calculator project developed to practise programming logic and understand interactive web functionality.</p><br><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-<div class="card"><h3>Python Learning and Practice</h3><p>A learning-based project focused on practising Python fundamentals, understanding programming concepts and improving problem-solving skills.</p><br><span class="tag">Python</span></div>
-<div class="card"><h3>AI Tools Exploration</h3><p>Exploring AI-powered tools and their applications in learning, productivity and digital creativity.</p><br><span class="tag">Artificial Intelligence Tools</span></div>
-</div></section>
-
-<section id="goals" class="reveal"><h2>My Future Goals</h2>
-<div class="card"><p>I believe that education, discipline and continuous learning are essential for building a meaningful career. My ambitions combine technological growth with an interest in public service.</p></div><br>
-<div class="grid">
-<div class="card"><h3>Artificial Intelligence and Technology</h3><ul>
-<li>Develop strong programming foundations.</li><li>Improve Python and web development skills.</li><li>Learn Artificial Intelligence and Machine Learning.</li><li>Build practical projects.</li><li>Gain experience in modern technologies.</li><li>Become a skilled professional in the technology field.</li>
-</ul></div>
-<div class="card"><h3>CSS and Public Administration</h3><ul>
-<li>Build a strong understanding of Pakistan's governance and administration.</li><li>Develop English writing and analytical skills.</li><li>Study relevant subjects gradually.</li><li>Prepare for the CSS examination after completing my degree.</li><li>Aim to join the Pakistan Administrative Service (PAS).</li>
-</ul></div>
-</div></section>
-
-<section id="contact" class="reveal"><h2>Let's Connect</h2>
-<div class="card" style="text-align:center">
-<p>Thank you for visiting my portfolio. I am always interested in learning, exploring new opportunities and connecting with people who share an interest in technology and innovation.</p><br>
-<a class="btn" href="mailto:muazmaalvi@gmail.com">Email Me</a>
-<a class="btn outline" href="https://github.com/muazmaalvi-sketch" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a class="btn outline" href="https://www.linkedin.com/in/muazma-alvi-b40a52459" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<!-- Add Fiverr button here when the actual profile URL is available. -->
-</div><br>
-<div class="card"><form onsubmit="sendMessage(event)">
-<label for="name">Your Name</label><input id="name" type="text" required>
-<label for="email">Your Email</label><input id="email" type="email" required>
-<label for="subject">Subject</label><input id="subject" type="text" required>
-<label for="message">Your Message</label><textarea id="message" rows="5" required></textarea>
-<button class="btn" type="submit">Send Message</button>
-</form></div></section>
-</main>
-
-<footer>
-<p>© 2027 Muazma Alvi. All Rights Reserved.</p><br>
-<a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-<a href="https://github.com/muazmaalvi-sketch" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a href="https://www.linkedin.com/in/muazma-alvi-b40a52459" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<br><br><p>Designed with curiosity, creativity and a passion for technology.</p>
-</footer>
-
-<button id="topBtn" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#contact">Contact</a></nav>
+<header id="home"><div class="ma">MA</div><h1>Hello, I'm <span>Muazma Alvi</span></h1><p>BS Artificial Intelligence Student | Aspiring AI Professional</p><br><p style="color:#AAB2C0">I am an ambitious and curious learner interested in Artificial Intelligence, programming and modern technology. I enjoy exploring new ideas, developing practical projects and continuously improving my technical knowledge.</p><br><a class="btn" href="#projects">Explore My Work</a><a class="btn outline" href="#contact">Contact Me</a></header>
+<section id="about"><h2>About Me</h2><div class="card"><p>My name is Muazma Alvi, and I am pursuing BS Artificial Intelligence at The Islamia University of Bahawalpur. I am interested in technology, programming and problem-solving, and in understanding how AI can solve real-world problems. I believe in continuous learning and practical experience. Alongside technology, I have a long-term interest in public administration and competitive examinations.</p></div></section>
+<section id="education"><h2>My Education</h2><div class="grid"><div class="card"><h3>BS Artificial Intelligence</h3><p>The Islamia University of Bahawalpur (IUB)<br>Status: Currently Studying<br>Pakistan</p></div><div class="card"><h3>F.Sc Pre-Medical</h3><p>The Canadian Institute<br>Rahim Yar Khan, Pakistan<br>Biology, Chemistry, Physics</p></div><div class="card"><h3>Matriculation</h3><p>The Prime Knowledge School</p></div></div><br><h2>Learning Resources</h2><div class="grid"><div class="card"><h3>🎓 Academic Learning</h3><p>University lectures, assignments and projects.</p></div><div class="card"><h3>📖 Books</h3><p>Books and academic study resources.</p></div><div class="card"><h3>💻 Programming</h3><p>Tutorials and practice.</p></div><div class="card"><h3>🤖 AI Tools</h3><p>Learning, productivity and creativity.</p></div></div></section>
+<section id="skills"><h2>Technical Skills</h2><div class="grid"><div class="card"><h3>🌐 HTML</h3><p>Basic Web Structure</p></div><div class="card"><h3>🎨 CSS</h3><p>Styling and Responsive Design</p></div><div class="card"><h3>🐍 Python</h3><p>Beginner Level</p></div><div class="card"><h3>🐙 GitHub</h3><p>Repository and Project Management</p></div><div class="card"><h3>🤖 AI</h3><p>Learning and Exploration</p></div><div class="card"><h3>✨ AI Tools</h3><p>AI-powered productivity tools</p></div><div class="card"><h3>⚡ JavaScript</h3><p>Currently Learning</p></div></div><br><div class="card" style="text-align:center"><span class="tag">Continuous Learning</span><span class="tag">Creativity</span><span class="tag">Problem-Solving</span><span class="tag">Adaptability</span><span class="tag">Time Management</span></div></section>
+<section><h2>Areas of Interest</h2><div class="grid"><div class="card"><h3>🤖 Artificial Intelligence</h3><p>Intelligent systems and AI applications.</p></div><div class="card"><h3>🐍 Python</h3><p>Programming fundamentals and logic.</p></div><div class="card"><h3>💻 Web Development</h3><p>Responsive, user-friendly websites.</p></div><div class="card"><h3>🚀 Innovation</h3><p>Modern digital tools and technology.</p></div><div class="card"><h3>🏛️ Public Administration</h3><p>Governance and public service.</p></div><div class="card"><h3>📚 CSS Examination</h3><p>Long-term interest in CSS preparation.</p></div></div></section>
+<section id="projects"><h2>My Projects</h2><div class="grid"><div class="card"><h3>Personal Portfolio Website</h3><p>Portfolio presenting my education, skills, interests and projects.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br><a class="btn" href="https://github.com/muazmaalvi-sketch" target="_blank">View GitHub</a></div><div class="card"><h3>Calculator Application</h3><p>Basic calculator to practise programming logic.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="card"><h3>Python Practice</h3><p>Practising Python fundamentals and problem-solving.</p><span class="tag">Python</span></div><div class="card"><h3>AI Tools Exploration</h3><p>Exploring AI tools for learning and creativity.</p><span class="tag">AI Tools</span></div></div></section>
+<section id="goals"><h2>My Future Goals</h2><div class="grid"><div class="card"><h3>AI and Technology</h3><ul><li>Strong programming foundations</li><li>Improve Python and web development</li><li>Learn AI and Machine Learning</li><li>Build practical projects</li><li>Become a skilled technology professional</li></ul></div><div class="card"><h3>CSS and Public Administration</h3><ul><li>Understand governance and administration</li><li>Develop English writing and analysis</li><li>Prepare for CSS after my degree</li><li>Aim to join Pakistan Administrative Service (PAS)</li></ul></div></div></section>
+<section id="contact"><h2>Let's Connect</h2><div class="card" style="text-align:center"><p>Thank you for visiting my portfolio. I am interested in learning, new opportunities and connecting with people interested in technology.</p><br><a class="btn" href="mailto:muazmaalvi@gmail.com">Email Me</a><a class="btn outline" href="https://github.com/muazmaalvi-sketch" target="_blank">GitHub</a><a class="btn outline" href="https://www.linkedin.com/in/muazma-alvi-b40a52459" target="_blank">LinkedIn</a><a class="btn outline" href="https://www.fiverr.com/muazmaalvi" target="_blank">Fiverr</a></div><br><div class="card"><form onsubmit="sendMessage(event)"><input id="name" placeholder="Your Name" required><input id="email" type="email" placeholder="Your Email" required><input id="subject" placeholder="Subject" required><textarea id="message" rows="5" placeholder="Your Message" required></textarea><button class="btn" style="width:100%">Send Message</button></form></div></section>
+<footer><p>© 2027 Muazma Alvi. All Rights Reserved.</p><br><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="https://github.com/muazmaalvi-sketch" target="_blank">GitHub</a><a href="https://www.linkedin.com/in/muazma-alvi-b40a52459" target="_blank">LinkedIn</a><a href="https://www.fiverr.com/muazmaalvi" target="_blank">Fiverr</a><br><br><p>Designed with curiosity, creativity and a passion for technology.</p></footer>
 <script>
-const menu=document.getElementById('menu'),burger=document.getElementById('burger');
-function toggleMenu(){
-const open=menu.classList.toggle('open');
-burger.setAttribute('aria-expanded',open);
-burger.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
-}
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{
-menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
-}));
-function sendMessage(e){
-e.preventDefault();
-const n=document.getElementById('name').value,em=document.getElementById('email').value,
-s=document.getElementById('subject').value,m=document.getElementById('message').value;
-window.location.href='mailto:muazmaalvi@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'\n\nFrom: '+n+'\nEmail: '+em);
-}
-const topBtn=document.getElementById('topBtn');
-window.addEventListener('scroll',()=>{
-topBtn.style.display=window.scrollY>400?'block':'none';
-document.querySelectorAll('header,section').forEach(sec=>{
-const r=sec.getBoundingClientRect();
-if(r.top<=140&&r.bottom>=140){
-document.querySelectorAll('.links a').forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+sec.id));
-}});
-});
-const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}));
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function sendMessage(e){e.preventDefault();var n=document.getElementById('name').value,em=document.getElementById('email').value,s=document.getElementById('subject').value,m=document.getElementById('message').value;location.href='mailto:muazmaalvi@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(m+'\n\nFrom: '+n+'\nEmail: '+em)}
 </script>
 </body>
 </html>
