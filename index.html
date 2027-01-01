@@ -1,4 +1,4 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -26,5 +26,53 @@ h1{font-size:45px;margin:12px 0 6px;background:linear-gradient(90deg,#7ee7ff,#b3
 .sir{max-width:580px;margin:24px auto 14px;padding:20px 16px;border-radius:24px;background:linear-gradient(135deg,rgba(255,215,0,.24),rgba(255,79,216,.18));border:2px solid gold;box-shadow:0 0 38px rgba(255,215,0,.55);animation:pulse 2s infinite alternate}
 @keyframes pulse{from{box-shadow:0 0 22px rgba(255,215,0,.35)}to{box-shadow:0 0 48px rgba(255,215,0,.75)}}
 .sir small{letter-spacing:3px;color:#ffe98a;font-weight:bold}
-.sirName{font-size:36px;font-weight:900;letter-spacing:1px;margin:8px 0;color:#fff;text-shadow:0 0 18px gold,0 2px 0 #b8860b}
-.info{max-width:580px;margin:14px auto;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(126,231,255,.55);border-radius:24px;padding:22px;line-height:2.05;box-shadow:0 0 35px rgba(126,231,
+.sirName{font-size:36px;font-weight:900;letter-spacing:1px;margin:8px 0;color:#fff;text-shadow:0 0 18px gold,0 2px 0 #b8860b}.info{max-width:580px;margin:14px auto;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(126,231,255,.55);border-radius:24px;padding:22px;line-height:2.05;box-shadow:0 0 35px rgba(126,231,255,.25);font-size:17px}
+.info b{color:#7ee7ff}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px auto;max-width:620px}
+.stat{flex:1;min-width:105px;background:rgba(255,255,255,.09);border:1px solid rgba(255,183,230,.5);border-radius:20px;padding:16px 8px}
+.stat strong{display:block;font-size:30px;color:#7ee7ff}
+.sub{color:#d8ecff;max-width:680px;margin:18px auto;line-height:1.75}
+.planetWrap{height:315px;display:flex;align-items:center;justify-content:center;position:relative}
+.orbit{position:absolute;width:298px;height:298px;border:1px dashed rgba(126,231,255,.55);border-radius:50%;animation:spin 13s linear infinite}
+.orbit i{position:absolute;top:-10px;left:50%;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#7ee7ff);box-shadow:0 0 20px #7ee7ff}
+.orbit2{width:240px;height:240px;animation-duration:8s;animation-direction:reverse}
+.orbit2 i{background:radial-gradient(circle at 35% 35%,#fff,#ff7ae0);box-shadow:0 0 20px #ff7ae0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.gear{position:absolute;right:9%;top:14px;font-size:58px;animation:spin 6s linear infinite;filter:drop-shadow(0 0 13px #7ee7ff)}
+.gear2{left:8%;right:auto;top:auto;bottom:18px;font-size:42px;animation-direction:reverse}
+.planet{width:190px;height:190px;border-radius:50%;position:relative;background:radial-gradient(circle at 30% 25%,#e3fbff 0,#7ee7ff 20%,#7b2fff 54%,#ff4fd8 82%,#16073d 100%);box-shadow:inset -30px -20px 48px rgba(0,0,0,.58),inset 15px 13px 32px rgba(255,255,255,.38),0 0 85px #4fc3ff;animation:float 4s ease-in-out infinite}
+.planet:before{content:"</>";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:900;color:#fff;text-shadow:0 0 20px #fff}
+.planet:after{content:"";<div id="loader">⚙️ Engineering the AI Galaxy... 🪐</div>
+<div class="stars"></div><div class="shoot"></div>
+<svg class="circuit" viewBox="0 0 100 100" preserveAspectRatio="none"><g stroke="#7ee7ff" stroke-width=".22" fill="#7ee7ff"><path d="M5 85 H28 V64 H48 V74 H72 V52 H95" fill="none"/><path d="M8 18 H30 V34 H52 V20 H76 V36 H94" fill="none"/><path d="M15 96 V78 H38 V90 H64 V78 H90" fill="none"/><circle cx="5" cy="85" r=".8"/><circle cx="48" cy="64" r=".8"/><circle cx="95" cy="52" r=".8"/><circle cx="8" cy="18" r=".8"/><circle cx="52" cy="34" r=".8"/><circle cx="94" cy="36" r=".8"/></g></svg>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<header id="home">
+<p class="small">⚙️ WELCOME TO MY AI GALAXY ⚙️</p>
+<h1>The AI Galaxy by Bebo</h1>
+<p class="tag">Engineering the Future 🚀</p>
+<div class="typing">Future AI Engineer | Muazma Alvi</div>
+<div class="sir"><small>👨‍🏫 SUBMITTED TO 👨‍🏫</small><div class="sirName">SIR RANA FARAZ</div><small>Department of Artificial Intelligence</small></div>
+<div class="info">👩‍🎓 <b>Name:</b> <strong>Muazma Alvi</strong><br>🤖 <b>Department:</b> <strong>Artificial Intelligence</strong><br>🎓 <b>Program:</b> BS Artificial Intelligence<br>📚 <b>Semester:</b> <strong>1st Semester</strong><br>🏫 <b>University:</b> The Islamia University of Bahawalpur (IUB)</div>
+<div class="stats"><div class="stat"><strong>3</strong>Projects</div><div class="stat"><strong>8</strong>Skills</div><div class="stat"><strong>1st</strong>Semester</div><div class="stat"><strong>AI</strong>Department</div></div>
+<p class="sub">Hi, I am Muazma Alvi, a future AI Engineer studying at IUB. I am learning Python, JavaScript, HTML, CSS, C++, GitHub and AI tools, and engineering my own galaxy one project at a time.</p>
+<div class="planetWrap"><div class="gear">⚙️</div><div class="gear gear2">⚙️</div><div class="orbit"><i></i></div><div class="orbit orbit2"><i></i></div><div class="planet"></div></div>
+<a class="btn" href="#projects">Explore My Galaxy</a><a class="btn" href="#contact">Contact Me</a>
+</header>
+<section id="about"><h2>🌠 Beyond the Stars</h2><div class="card">Hello! I am <b>Muazma Alvi</b>, a student of <b>BS Artificial Intelligence, 1st Semester</b>, in the <b>Department of Artificial Intelligence</b> at The Islamia University of Bahawalpur. My dream is to become an <b>AI Engineer</b> who builds smart technology that helps people. I am learning <b>Python, JavaScript, HTML, CSS and C++</b>, along with artificial intelligence, web development and engineering.<br><br><span class="badge">Submitted To: SIR RANA FARAZ</span></div></section><section id="projects"><h2>🌌 My Engineering Projects</h2><div class="cards">
+<div class="card"><div class="icon">🚀</div><h3>Portfolio Website</h3><p>My personal AI Galaxy portfolio created with HTML, CSS and JavaScript, hosted on GitHub Pages.</p><p><span class="badge">HTML | CSS | JavaScript</span></p></div>
+<div class="card"><div class="icon">🧮</div><h3>Calculator</h3><p>A calculator project built with programming logic, like Python and C++ thinking.</p><p><span class="badge">Python | C++ | Logic</span></p></div>
+<div class="card"><div class="icon">🤖</div><h3>AI Chatbot</h3><p>An AI chatbot project exploring how artificial intelligence interacts with users.</p><p><span class="badge">AI | Python | Chatbot</span></p></div>
+</div></section>
+<section><h2>🛰️ My Journey to Become an AI Engineer</h2><div class="cards">
+<div class="card"><h3>🎓 Academic Journey</h3><p>Studying BS Artificial Intelligence, 1st Semester, Department of Artificial Intelligence, IUB.</p></div>
+<div class="card"><h3>💻 Coding Journey</h3><p>Learning Python, JavaScript, HTML, CSS, C++ and AI tools every day.</p></div>
+<div class="card"><h3>🚀 Future Goal</h3><p>To become an AI Engineer and build technology that helps people.</p></div>
+</div></section>
+<section id="contact"><h2>💌 Let's Connect Across the Galaxy</h2><div class="card">
+<label>Your Name</label><input placeholder="Enter your name">
+<label>Email Address</label><input placeholder="Enter your email">
+<label>Message</label><textarea rows="4" placeholder="Write your message"></textarea>
+<button>Send Message</button></div></section>
+<footer>⚙️ Designed and Engineered by <b>Muazma Alvi (Bebo)</b> 💜<br>BS Artificial Intelligence, 1st Semester, IUB<br><span class="footerSir">Submitted To: SIR RANA FARAZ</span><br><a href="#home">Home</a> · <a href="#about">About</a> · <a href="#skills">Skills</a> · <a href="#projects">Projects</a></footer>
+</body>
+</html>  
